@@ -41,7 +41,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-20 md:py-28" style={{ background: "#0A0A0A" }}>
+    <section id="services" className="pt-32 pb-20 md:pt-40 md:pb-28" style={{ background: "#0A0A0A" }}>
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center mb-14">
           <h2
